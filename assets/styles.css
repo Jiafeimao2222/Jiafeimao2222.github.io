@@ -2086,4 +2086,8 @@ main {
 .post-pn .lbl{color:var(--faint); font-size:11px}
 .post-pn .t{color:var(--ink); font-family:var(--serif); font-size:16px; font-weight:600; line-height:1.5}
 .post-pn .next{text-align:right}
+/* ---- about page: 居中标题块，左右间距同 articles（container）---- */
+.about .about-intro{display:block; text-align:center; padding:72px 0 40px}
+.about .about-intro h1{margin:0 0 4px}
+.about .about-intro p:last-child{margin:16px auto 0; max-width:560px}
 @media (max-width:700px){ .post-pn{grid-template-columns:1fr} .post-pn .next{text-align:left} }
