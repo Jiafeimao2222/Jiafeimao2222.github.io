@@ -2086,4 +2086,7 @@ main {
 .post-pn .lbl{color:var(--faint); font-size:11px}
 .post-pn .t{color:var(--ink); font-family:var(--serif); font-size:16px; font-weight:600; line-height:1.5}
 .post-pn .next{text-align:right}
-@media (max-width:700px){ .post-pn{grid-template-columns:1fr} .post-pn .next{text-align:left} }
+/* ---- about page: 去头像/去按钮后的版式修正 + 左右留白 ---- */
+.about-intro{grid-template-columns:1fr}
+.about-intro,.about-grid{width:min(880px,100%); margin-inline:auto; padding-inline:24px}
+@media (max-width:700px){ .post-pn{grid-template-columns:1fr} .post-pn .next{text-align:left} .about-intro,.about-grid{padding-inline:0} }
