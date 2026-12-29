@@ -1,42 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>我的博客</title>
-  <meta property="og:title" content="我的博客">
-  <meta property="og:site_name" content="我的博客">
-  <meta property="og:type" content="website">
-  <link rel="stylesheet" href="/css/blog.css">
+  <meta name="description" content="这里收藏阅读后的思考、生活里的微光，以及那些值得被认真记住的瞬间。不必匆忙，欢迎坐下来读一会儿。">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>我的博客 · 把日子认真写下</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
 </head>
 <body>
-  <div class="top"><div class="site">
-    <div class="brand"><a href="/"><span class="dot">●</span> 我的博客</a></div>
-    <nav>
-      <a href="/" class="active">首页</a>
-      <a href="/archives/">全部文章</a>
-      <a href="/about/">关于</a>
-    </nav>
-  </div></div>
-  <main class="site">
+  <a class="skip-link" href="#app">跳到正文</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="我的博客首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">我的<span>博客</span></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/" aria-current="page">首页</a>
+        <a href="/articles/">文章</a>
+        <a href="/about/">关于</a>
+      </nav>
+      <div class="header-actions">
+        <a class="rss-mark" href="https://github.com/Jiafeimao2222" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16M5 19h.01"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main id="app" tabindex="-1">
 
-  <div class="hero">
-    <h1>我的博客</h1>
-    <p class="tagline">记录生活、思考与代码</p>
-    <p class="intro">你好！这是我的个人博客。平时会写写代码、生活随想和一些折腾记录。</p>
-  </div>
-  <div class="section">
-    <h2>最新文章<span class="count">1</span></h2>
-  <a class="post-card" href="/2026/12/29/hello-world/">
-    <div class="meta"><span class="date">2026-12-29</span><span class="chip">Hexo</span></div>
-    <h3>Hello World</h3>
-    <p class="excerpt">Welcome to Hexo! 这是你的第一篇博客。更多内容可以查看 documentation。 更多信息：Writing 更多信息：Server 更多信息：Generating 更多信息：Deployment</p>
-  </a>
-  </div>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">A QUIET PLACE FOR WORDS</p>
+        <h1>把日子认真写成<br><em>温柔的诗。</em></h1>
+        <p class="hero-description">这里收藏阅读后的思考、生活里的微光，以及那些值得被认真记住的瞬间。不必匆忙，欢迎坐下来读一会儿。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="/articles/">开始阅读</a>
+          <a class="button button-outline" href="/about/">关于这个小站</a>
+        </div>
+        <div class="hero-stats" aria-label="博客统计">
+        <div class="stat"><strong>1</strong><span>篇公开文章</span></div>
+        <div class="stat"><strong>∞</strong><span>种生活可能</span></div>
+        </div>
+      </div>
+      <div class="hero-side" aria-hidden="true">
+        <div class="hero-orbit"></div>
+        <div class="journal-card">
+          <span class="journal-date">A NOTE TO MYSELF</span>
+          <blockquote>愿我们保有<br>感受世界的<br><span>柔软与热忱。</span></blockquote>
+          <div class="journal-signature">写于一个普通清晨</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-line">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">EDITOR'S PICK</p><h2>最近的一篇</h2></div>
+        </div>
+        <article class="featured">
+          <div class="featured-content">
+            <span class="featured-label">技术记录 · 最新发布</span>
+            <h2><a href="/post/hello-world/">Hello World</a></h2>
+            <p class="featured-summary">Welcome to Hexo! 这是你的第一篇博客。更多内容可以查看 documentation。 更多信息：Writing 更多信息：Server 更多信息：Generatin…</p>
+            <div class="featured-meta">
+              <time>2026年12月29日</time>
+              <span>1 分钟阅读</span>
+            </div>
+          </div>
+          <a class="featured-art" href="/post/hello-world/" aria-label="阅读Hello World">
+            <span class="featured-character">技</span>
+            <small>READING IS A SLOW JOURNEY</small>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">RECENT STORIES</p><h2>文字里的生活切片</h2></div>
+          <a class="section-link" href="/articles/">查看全部文章 →</a>
+        </div>
+    <div class="article-grid"><div class="empty-state"><strong>还没有更多文章</strong>把内容发给厨师长，博客就会长出新篇章。</div></div>
+      </div>
+    </section>
+    <section class="container home-note">
+      <div><h2>世界很快，这里很慢。</h2><p>不写热点，不追赶喧哗，只记录真正触动自己的事情。</p></div>
+      <div class="note-topics"><span>生活随笔</span><span>阅读与思考</span><span>技术折腾</span></div>
+    </section>
   </main>
-  <footer class="site">
-    <span class="gh"><a href="https://github.com/Jiafeimao2222" target="_blank" rel="noopener">GitHub</a></span>
-    © 2026 我的博客 · 由老板的键盘 + AI 厨师长 共同维护
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="brand footer-brand" href="/" aria-label="我的博客首页">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-name">我的<span>博客</span></span>
+        </a>
+        <p>记录日常的纹理，也记录思想的微光。</p>
+      </div>
+      <div class="footer-note">
+        <p>保持好奇，真诚表达。</p>
+        <p>© <span id="current-year">2026</span> 我的博客</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

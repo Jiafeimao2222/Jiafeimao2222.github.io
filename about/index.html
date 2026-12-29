@@ -1,35 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>关于</title>
-  <meta property="og:title" content="关于">
-  <meta property="og:site_name" content="我的博客">
-  <meta property="og:type" content="website">
-  <link rel="stylesheet" href="/css/blog.css">
+  <meta name="description" content="这里收藏阅读后的思考、生活里的微光，以及那些值得被认真记住的瞬间。不必匆忙，欢迎坐下来读一会儿。">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>关于 · 我的博客</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
 </head>
 <body>
-  <div class="top"><div class="site">
-    <div class="brand"><a href="/"><span class="dot">●</span> 我的博客</a></div>
-    <nav>
-      <a href="/">首页</a>
-      <a href="/archives/">全部文章</a>
-      <a href="/about/" class="active">关于</a>
-    </nav>
-  </div></div>
-  <main class="site">
+  <a class="skip-link" href="#app">跳到正文</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="我的博客首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">我的<span>博客</span></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/">首页</a>
+        <a href="/articles/">文章</a>
+        <a href="/about/" aria-current="page">关于</a>
+      </nav>
+      <div class="header-actions">
+        <a class="rss-mark" href="https://github.com/Jiafeimao2222" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16M5 19h.01"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main id="app" tabindex="-1">
 
-  <div class="hero"><h1>关于</h1></div>
-  <div class="article"><div class="content"><h2 id="关于我">关于我</h2>
-<p>这里写我的自我介绍。把内容发给厨师长，这里就会更新。</p>
-<ul><li><strong>昵称</strong>：加菲猫</li><li><strong>GitHub</strong>：<a href="https://github.com/Jiafeimao2222" target="_blank" rel="noopener">Jiafeimao2222</a></li></ul>
-<h2 id="这个博客">这个博客</h2>
-<ul><li>一个静态博客，部署在 GitHub Pages</li><li>内容由厨师长（AI 助手）帮忙维护：发内容给我，我就更新网页</li></ul></div></div>
+    <section class="about-intro">
+      <div class="about-avatar" aria-hidden="true">猫</div>
+      <div>
+        <p class="eyebrow">ABOUT THIS LITTLE CORNER</p>
+        <h1>你好，欢迎来到我的精神角落。</h1>
+        <p>这是我的个人博客。在快速滑动的信息流之外，为自己保留一块可以慢慢书写、认真思考的地方。如果某段文字也曾触动你，欢迎留下你的声音。</p>
+        <div class="hero-actions">
+          <a class="button button-outline button-small" href="https://github.com/Jiafeimao2222" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+    <section class="about-grid">
+      <article class="about-card"><span>01 / LIVING</span><h2>记录生活</h2><p>留意一顿晚餐、一场落日和一次散步。平凡的日常里，藏着许多值得反复体会的细节。</p></article>
+      <article class="about-card"><span>02 / THINKING</span><h2>慢慢思考</h2><p>写作是整理思绪的方式。不追求标准答案，只希望每一次表达都诚实、具体，并且保有温度。</p></article>
+      <article class="about-card"><span>03 / BUILDING</span><h2>折腾与创造</h2><p>喜欢把想法做成看得见摸得着的东西——一个网页、一个工具、一次小实验。</p></article>
+    </section>
   </main>
-  <footer class="site">
-    <span class="gh"><a href="https://github.com/Jiafeimao2222" target="_blank" rel="noopener">GitHub</a></span>
-    © 2026 我的博客 · 由老板的键盘 + AI 厨师长 共同维护
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="brand footer-brand" href="/" aria-label="我的博客首页">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-name">我的<span>博客</span></span>
+        </a>
+        <p>记录日常的纹理，也记录思想的微光。</p>
+      </div>
+      <div class="footer-note">
+        <p>保持好奇，真诚表达。</p>
+        <p>© <span id="current-year">2026</span> 我的博客</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
