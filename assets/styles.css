@@ -2002,10 +2002,6 @@ main {
     display: none;
   }
 
-  .brand-name > span {
-    display: none;
-  }
-
   .hero-actions {
     align-items: stretch;
     flex-direction: column;
